@@ -1,6 +1,6 @@
 {
  "id": "org.liamcanning.imdbrows",
- "version": "1.0.20261205",
+ "version": "1.0.20261206",
  "name": "IMDb Rows",
  "description": "Curated rows sorted by IMDb rating, rebuilt weekly.",
  "resources": [
@@ -1080,7 +1080,6 @@
       "Comedy",
       "Crime",
       "Documentary",
-      "Drama",
       "History"
      ],
      "isRequired": true
