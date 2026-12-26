@@ -1,6 +1,6 @@
 {
  "id": "org.liamcanning.imdbrows",
- "version": "1.0.20261225",
+ "version": "1.0.20261226",
  "name": "IMDb Rows",
  "description": "Curated rows sorted by IMDb rating, rebuilt weekly.",
  "resources": [
@@ -280,7 +280,6 @@
       "Animation",
       "Comedy",
       "Crime",
-      "Documentary",
       "Drama",
       "Fantasy",
       "Horror",
